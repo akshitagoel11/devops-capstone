@@ -1,7 +1,7 @@
 # CloudLedger — End-to-End DevOps Automation Platform (ENSP461 Capstone)
 
-**Student:** Abhinav Kumar (`2301730191`)  
-**Repository:** https://github.com/theabhinav0231/devops-capstone  
+**Student:** Akshita Goel (`2301730231`)  
+**Repository:** https://github.com/akshitagoel11/devops-capstone  
 **Domain Application:** CloudLedger — FinTech Payment & Transaction Ledger Microservice  
 **Environment:** Ubuntu 24.04 LTS (WSL2) | Docker | Kubernetes (Minikube) | Terraform | Ansible | Prometheus | HashiCorp Vault | Trivy
 
@@ -21,7 +21,7 @@ CI/CD Pipeline (Jenkinsfile / GitHub Actions)
 Infrastructure Automation (Terraform + Idempotent Ansible)
    │
    ▼
-Kubernetes Orchestration (Minikube namespace: capstone-abhinav)
+Kubernetes Orchestration (Minikube namespace: capstone-akshita)
    ├── Stable (v1.0.0) + Canary (v1.1.0) Weighted Rollout & Auto-Rollback
    ├── HPA + NetworkPolicy + Liveness/Readiness Probes
    └── GitOps Reconciler (Git SSOT Drift Self-Healing)
